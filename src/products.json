@@ -1,0 +1,14 @@
+[
+  {"id":"duo","name":"K-Duo Hot & Iced Single Serve & Carafe Coffee Maker","price":109.99,"oldPrice":219.99,"image":"K-Duo-hot-and-iced-Single-Serve-Carafe-Coffee-Maker-Gen2_5000396548_swatch","rating":"4.5","reviews":"1,646"},
+  {"id":"supreme-plus","name":"K-Supreme Plus Special Edition Coffee Maker","price":89.99,"oldPrice":219.99,"image":"K-Supreme-Plus-SE-Coffee-Maker_5000369246_swatch","rating":"4.7","reviews":"191"},
+  {"id":"iced-plus","name":"K-Iced Plus Single Serve Coffee Maker","price":59.99,"oldPrice":149.99,"image":"k-iced-plus-single-serve-coffee-maker_5000373472_swatch","rating":"4.5","reviews":"390"},
+  {"id":"elite","name":"K-Elite Single Serve Coffee Maker","price":118.99,"oldPrice":209.99,"image":"K-Elite-Single-Serve-Coffee-Maker_5000359833_swatch","rating":"4.4","reviews":"5,572"},
+  {"id":"classic","name":"K-Classic Coffee Maker","price":99.99,"oldPrice":149.99,"image":"K50-Coffee-Maker_5000345253_swatch","rating":"4.6","reviews":"9,120"},
+  {"id":"supreme","name":"K-Supreme Single Serve Coffee Maker Gen 2","price":99.99,"oldPrice":169.99,"image":"Keurig-K-Supreme-Gen2_5000393168_swatch","rating":"4.5","reviews":"624"},
+  {"id":"mini-plus","name":"K-Mini Plus Single Serve Coffee Maker","price":79.99,"oldPrice":109.99,"image":"K-Mini-Plus-Coffee-Maker_5000200239_swatch","rating":"4.4","reviews":"3,852"},
+  {"id":"mini-mate-plus","name":"K-Mini Mate Plus Coffee Maker","price":89.99,"oldPrice":119.99,"image":"Keurig-Mini-Mate-Plus_5000390178_swatch","rating":"4.6","reviews":"248"},
+  {"id":"mini-mate","name":"K-Mini Mate Coffee Maker","price":69.99,"oldPrice":99.99,"image":"Keurig-Mini-Mate_5000391687_swatch","rating":"4.5","reviews":"352"},
+  {"id":"slim","name":"K-Slim Single Serve Coffee Maker","price":89.99,"oldPrice":129.99,"image":"K-Slim-Single-Serve-Coffee-Maker_5000368216_swatch","rating":"4.5","reviews":"2,312"},
+  {"id":"barista","name":"K-Cafe Barista Bar Coffee Maker and Frother","price":139.99,"oldPrice":199.99,"image":"K-Cafe-Barista-Bar_5000374606_swatch","rating":"4.6","reviews":"786"},
+  {"id":"crema","name":"K-Crema High Pressure Coffee Maker","price":149.99,"oldPrice":199.99,"image":"K-Crema-Coffee-Maker_5000380920_swatch","rating":"4.5","reviews":"208"}
+]
