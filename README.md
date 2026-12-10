@@ -17,4 +17,4 @@ The app uses the `class9-21` Firebase project's web app for email/password authe
 
 ## Deployment
 
-Live site: https://class9-21.web.app
+Live site: https://in-info-web4.luddy.indianapolis.iu.edu/~xkyser/coffeestore-final/
